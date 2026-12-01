@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 칭찬 뽑기</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#FFF6E5;font-family:sans-serif;text-align:center}
+.box{background:#fff;border-radius:24px;padding:40px 28px;max-width:520px;margin:20px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+h1{color:#1E2F54;font-size:2rem;margin:0 0 20px}
+#msg{font-size:1.6rem;color:#333;min-height:4em;line-height:1.5}
+button{font-size:1.4rem;padding:16px 36px;border:0;border-radius:999px;background:#BB9F61;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🌼 오늘의 칭찬 뽑기</h1>
+<div id="msg">버튼을 눌러 보세요!</div>
+<button onclick="pick()">칭찬 받기</button>
+</div>
+<script>
+const list=["오늘도 새로운 걸 배우는 당신, 정말 멋져요!","당신의 웃음은 주변을 밝게 해요.","포기하지 않는 마음이 가장 큰 재능이에요.","천천히 가도 괜찮아요. 잘하고 있어요.","당신 덕분에 누군가는 오늘 더 행복했을 거예요.","처음 해 보는 일에 도전한 용기, 박수!","당신의 경험은 세상에 하나뿐인 보물이에요.","오늘 하루도 정말 수고 많으셨어요."];
+function pick(){document.getElementById('msg').textContent=list[Math.floor(Math.random()*list.length)];}
+</script>
+</body>
+</html>
